@@ -24,9 +24,9 @@ lordskidgod@github:~$ ./welcome.sh
 ---
 
 # 💫 About Me:
-- 🔭 I'm currently working on [Merno](https://www.mernoapp.com/)
+- 🔭 I'm currently working on [Clumcy](https://www.clumcy.com/)
 - 💼 HQ Manager & Co-founder @ [Ceylon Network, Inc.](https://dsc.gg/ceylonnetwork)⚡
-- 😎 Director @ [VorteX eSports](https://discord.gg/HukEDCTZsg)🌪
+- 😎 Director, Esports Ops @ [VorteX Clan](https://discord.gg/HukEDCTZsg)🌪
 - 🌱 Lead Developer @ [PROJECT | CN DEVELOPMENT UNIT](https://discord.gg/T866cmAKBJ)🚀
 - 💻 Junior Fullstack Web Developer.🌐
 - 🤖 Discord Bot Developer.
