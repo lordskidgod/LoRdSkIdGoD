@@ -70,47 +70,31 @@ const januk = {
 
 # 🧰 Tech Arsenal
 
-<h3 align="left">Languages 💻</h3>
+<h3 align="left"> Tools :tools:</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,html,css,python,lua,bash,powershell" />
+    <img src="https://skillicons.dev/icons?i=ae,androidstudio,appwrite,arduino,au,blender,git,bootstrap,codepen,bots,figma,flutter,idea,ai,md,nginx,ps,powershell,pr,unity,unreal,vscode,xd" />
   </a>
 </p>
 
-<h3 align="left">Frameworks & Libraries 🧩</h3>
+---
+
+<h3 align="left">Languages :computer:</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,vite,tailwind,bootstrap,flutter" />
+    <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nodejs,vite,python,mongodb,mysql,lua,powershell" />
   </a>
 </p>
 
-<h3 align="left">Databases 🗄️</h3>
+---
+
+<h3 align="left">Services :rocket:</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,firebase,supabase,appwrite" />
+    <img src="https://skillicons.dev/icons?i=aws,azure,cloudflare,devto,firebase,supabase,gcp,discord,github,heroku,netlify,vercel,replit,instagram,twitter,linkedin,postman,stackoverflow,webflow,wordpress" />
   </a>
 </p>
 
-<h3 align="left">Tools 🛠️</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio,postman,docker,linux,nginx,arduino,bots,md" />
-  </a>
-</p>
-
-<h3 align="left">Design & Creative 🎨</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=figma,xd,ps,ai,ae,pr,au,blender,unity,unreal" />
-  </a>
-</p>
-
-<h3 align="left">Services & Platforms 🚀</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,vercel,netlify,heroku,replit,discord,webflow,wordpress,codepen" />
-  </a>
-</p>
 
 ---
 
