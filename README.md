@@ -141,38 +141,13 @@ const januk = {
 
 ---
 
-## 🕹️ Pac-Man Contribution Graph
+## :joystick: Pac-Man Contribution Graph
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lordskidgod/LoRdSkIdGoD/output/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lordskidgod/LoRdSkIdGoD/output/pacman-contribution-graph.svg" />
   <img alt="pacman" src="https://raw.githubusercontent.com/lordskidgod/LoRdSkIdGoD/output/pacman-contribution-graph-dark.svg" />
 </picture>
-
----
-
-# 📌 Featured Projects
-
-<!-- Replace the repo names below with your own best projects -->
-<div align="center">
-  <a href="https://github.com/lordskidgod/YOUR-REPO-1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lordskidgod&repo=YOUR-REPO-1&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/lordskidgod/YOUR-REPO-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lordskidgod&repo=YOUR-REPO-2&theme=tokyonight&hide_border=true" /></a>
-  <br/>
-  <a href="https://github.com/lordskidgod/YOUR-REPO-3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lordskidgod&repo=YOUR-REPO-3&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/lordskidgod/YOUR-REPO-4"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lordskidgod&repo=YOUR-REPO-4&theme=tokyonight&hide_border=true" /></a>
-</div>
-
----
-
-# 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://twitter.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://dev.to/YOUR_HANDLE"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" /></a>
-</p>
 
 ---
 
@@ -196,6 +171,8 @@ CATching bugs in code...
       `*-*   `*-*  `*-*'
 ```
 
+---
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" />
+  <img src="https://komarev.com/ghpvc/?username=lordskidgod&color=3848C3&style=flat-square&label=Profile+Views" />
 </div>
